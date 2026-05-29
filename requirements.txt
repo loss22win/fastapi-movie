@@ -1,0 +1,6 @@
+fastapi>=0.136.0
+uvicorn[standard]>=0.48.0
+moviebox-api>=0.5.0
+httpx>=0.28.0
+python-dotenv>=1.1.0
+aiofiles>=25.1.0
